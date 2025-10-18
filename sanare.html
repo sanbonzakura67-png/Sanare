@@ -1,0 +1,284 @@
+﻿<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanare — Медициналық Орталығы</title>
+  <meta name="description" content="Sanare — премиум медициналық орталығы, Семей. Қабылдауға жазылу, дәрігерлер және қызметтер.">
+  <style>
+    :root{--bg:#0b0b0b;--card:#0f0f0f;--gold:#c59d2b;--muted:#9b9b9b}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#fff;background:linear-gradient(180deg,var(--bg) 0%, #070707 100%)}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#e6c86a);display:grid;place-items:center;color:#0b0b0b;font-weight:800;font-size:20px}
+    h1{margin:0;font-size:20px;letter-spacing:0.6px}
+    nav{display:flex;gap:10px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a.active, nav a:hover{color:#fff;background:rgba(197,157,43,0.08);border:1px solid rgba(197,157,43,0.12)}
+    main{display:grid;grid-template-columns:1fr 340px;gap:24px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .hero{display:flex;flex-direction:column;gap:10px}
+    p.lead{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+    .service{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease;border:1px solid rgba(255,255,255,0.02)}
+    .service:hover{transform:translateY(-6px);box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    .service img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:8px}
+    .muted{color:var(--muted);font-size:13px}
+    .gold{color:var(--gold)}
+    .sidebar .contact{display:flex;flex-direction:column;gap:8px}
+    .btn{background:var(--gold);color:#070707;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block}
+    .doctors{display:flex;flex-direction:column;gap:12px}
+    .doc{display:flex;gap:12px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:10px;background:rgba(197,157,43,0.12);display:grid;place-items:center;font-weight:800;color:var(--gold)}
+    form label{display:block;font-weight:700;margin-top:8px;color:var(--muted);font-size:13px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff;margin-top:6px}
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+    .gallery{display:flex;gap:10px;flex-wrap:wrap}
+    .gallery img{width:calc(50% - 10px);border-radius:8px;height:140px;object-fit:cover;border:1px solid rgba(255,255,255,0.03)}
+    @media(max-width:920px){main{grid-template-columns:1fr;padding:0} .gallery img{width:100%;height:180px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>Sanare</h1>
+          <div class="muted">Премиум медициналық орталығы — Семей</div>
+        </div>
+      </div>
+      <nav id="mainNav">
+        <a href="#home" data-tab="home" class="active">Басты</a>
+        <a href="#services" data-tab="services">Қызметтер</a>
+        <a href="#doctors" data-tab="doctors">Дәрігерлер</a>
+        <a href="#booking" data-tab="booking">Қабылдауға жазылу</a>
+        <a href="#contact" data-tab="contact">Байланыс</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card" id="content">
+        <div id="home" class="tab">
+          <div class="hero">
+            <h2 class="gold">Бірегей күтім — Сенімді нәтиже</h2>
+            <p class="lead">Sanare — заманауи диагностика, тәжірибелі мамандар және жеке атмосфера. Қызметтеріміз арқылы денсаулығыңызды қорғаңыз.</p>
+
+            <div class="services">
+              <div class="service" data-service="terapiya">
+                <img src="https://images.unsplash.com/photo-1580281657527-47a6c7c8a86f?auto=format&fit=crop&w=1200&q=80" alt="Терапия">
+                <strong>Терапия</strong>
+                <div class="muted">Ішкі аурулардың диагностикасы мен емдеу</div>
+              </div>
+              <div class="service" data-service="pediatriya">
+                <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1200&q=80" alt="Педиатрия">
+                <strong>Педиатрия</strong>
+                <div class="muted">Балаларға арналған кешенді күтім</div>
+              </div>
+              <div class="service" data-service="uzi">
+                <img src="https://images.unsplash.com/photo-1629747491323-bb8a9c516650?auto=format&fit=crop&w=1200&q=80" alt="УЗИ">
+                <strong>УЗИ және диагностика</strong>
+                <div class="muted">Жоғары дәлдіктегі зерттеулер</div>
+              </div>
+              <div class="service" data-service="lab">
+                <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=80" alt="Лаборатория">
+                <strong>Лаборатория</strong>
+                <div class="muted">Жылдам және сенімді зерттеу нәтижелері</div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" href="#booking" onclick="activateTab('booking')">Қабылдауға жазылу</a>
+              <a class="btn" href="tel:+77758202327">☎ 87758202327</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="services" class="tab" style="display:none">
+          <h2 class="gold">Қызметтеріміз</h2>
+          <p class="muted">Әр қызмет туралы толық мәлімет алу үшін таңдаңыз.</p>
+          <div id="service-list" style="margin-top:12px"></div>
+        </div>
+
+        <div id="service-detail" class="tab" style="display:none"></div>
+
+        <div id="doctors" class="tab" style="display:none">
+          <h2 class="gold">Дәрігерлер</h2>
+          <div class="doctors" style="margin-top:12px">
+            <div class="doc card" style="padding:12px;align-items:center">
+              <div class="avatar">А</div>
+              <div>
+                <strong>Аманов А. — Терапевт</strong>
+                <div class="muted">10 жыл тәжірибе</div>
+              </div>
+            </div>
+            <div class="doc card" style="padding:12px;align-items:center">
+              <div class="avatar">Г</div>
+              <div>
+                <strong>Гүлжанова Г. — Педиатр</strong>
+                <div class="muted">Балалар медицинасы</div>
+              </div>
+            </div>
+            <div class="doc card" style="padding:12px;align-items:center">
+              <div class="avatar">И</div>
+              <div>
+                <strong>Ибраимов И. — Диагностика маманы</strong>
+                <div class="muted">УЗИ және зерттеулер</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="booking" class="tab" style="display:none">
+          <h2 class="gold">Қабылдауға жазылу</h2>
+          <p class="muted">Форма арқылы жазылыңыз — біз сізге электрондық пошта арқылы растау жібереміз.</p>
+
+          <!-- ВАЖНО: заменить action на Formspree endpoint или использовать Netlify Forms. -->
+          <!-- Ниже — пример с Formspree: замените 'YOUR_FORMSPREE_ID' на ваш id. -->
+
+          <form id="bookingForm" class="card" style="margin-top:12px" method="POST" action="https://formspree.io/f/YOUR_FORMSPREE_ID">
+            <input type="hidden" name="_subject" value="Жаңа қабылдау өтініші — Sanare">
+            <label for="name">Аты-жөні</label>
+            <input id="name" name="name" type="text" required placeholder="Толық аты-жөніңіз">
+
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" required placeholder="8775xxxxxxx">
+
+            <label for="serviceSelect">Қызмет түрі</label>
+            <select id="serviceSelect" name="service">
+              <option>Терапия</option>
+              <option>Педиатрия</option>
+              <option>УЗИ</option>
+              <option>Лаборатория</option>
+            </select>
+
+            <label for="date">Күні және уақыты (міндетті емес)</label>
+            <input id="date" name="date" type="datetime-local">
+
+            <label for="note">Ескертпе</label>
+            <textarea id="note" name="message" rows="4" placeholder="Қосымша ақпарат..."></textarea>
+
+            <div style="display:flex;gap:8px;margin-top:12px">
+              <button type="submit" class="btn">Жіберу</button>
+              <button type="button" id="resetBtn" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:10px 12px;border-radius:8px">Тазарту</button>
+            </div>
+
+            <p class="muted" style="margin-top:10px;font-size:13px">Форма жіберілгеннен кейін сізге растау электрондық поштаға келеді. Егер Formspree қолдансаңыз, оның ішінде көрсетілген почтаға жіберіледі.</p>
+          </form>
+        </div>
+
+        <div id="contact" class="tab" style="display:none">
+          <h2 class="gold">Байланыс</h2>
+          <div class="muted">Сатпаева 23, Семей</div>
+          <div style="margin-top:12px" class="gallery">
+            <img src="https://images.unsplash.com/photo-1526256262350-7da7584cf5eb?auto=format&fit=crop&w=1200&q=80" alt="Фасад">
+            <img src="https://images.unsplash.com/photo-1580281657527-47a6c7c8a86f?auto=format&fit=crop&w=1200&q=80" alt="Кабинет">
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <p>Телефон: <a href="tel:+77758202327" style="color:var(--gold);text-decoration:none">87758202327</a></p>
+            <p>Электрондық пошта: <a href="mailto:sanbonzakura67@gmail.com" style="color:var(--gold);text-decoration:none">sanbonzakura67@gmail.com</a></p>
+            <p>Веб: <a href="https://sanare.example" target="_blank" style="color:var(--gold);text-decoration:none">https://sanare.example</a> (адресті Netlify-қа жариялағанда нақты URL болады)</p>
+          </div>
+
+          <div style="margin-top:12px">
+            <iframe src="https://maps.google.com/maps?q=Сатпаева%2023%2C%20Семей&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="240" style="border:0;border-radius:8px"></iframe>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="sidebar" style="width:320px">
+        <div class="card">
+          <h3 class="gold">Жылдам байланыс</h3>
+          <div class="contact">
+            <div><strong>Телефон:</strong> <a href="tel:+77758202327" style="color:var(--gold);text-decoration:none">87758202327</a></div>
+            <div><strong>Почта:</strong> <a href="mailto:sanbonzakura67@gmail.com" style="color:var(--gold);text-decoration:none">sanbonzakura67@gmail.com</a></div>
+            <div><strong>Мекен-жай:</strong> Сатпаева 23, Семей</div>
+          </div>
+          <div style="margin-top:12px"><a class="btn" href="#booking" onclick="activateTab('booking')">Қабылдауға жазылу</a></div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4 class="gold">Жұмыс уақыты</h4>
+          <div class="muted">Дүйсенбі — Жұма: 08:00 — 18:00<br>Сенбі: 09:00 — 14:00<br>Жексенбі — демалыс</div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © 2025 Sanare. Барлық құқықтар қорғалған. Мекен-жай: Сатпаева 23 — Тел: 87758202327
+    </footer>
+  </div>
+
+  <script>
+    // SPA табтар
+    const navLinks = document.querySelectorAll('nav a');
+    const tabs = document.querySelectorAll('.tab');
+    function activateTab(id){
+      // hide all
+      tabs.forEach(t => t.style.display = 'none');
+      // remove active
+      navLinks.forEach(a => a.classList.remove('active'));
+      // show requested
+      const el = document.getElementById(id);
+      if(el) el.style.display = 'block';
+      // set nav active
+      const link = document.querySelector(`nav a[data-tab="${id}"]`);
+      if(link) link.classList.add('active');
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    navLinks.forEach(a => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = a.dataset.tab;
+      activateTab(id);
+      history.replaceState(null,'',`#${id}`);
+    }));
+
+    // инициалиазация
+    const hash = location.hash.replace('#','') || 'home';
+    activateTab(hash);
+
+    // сервисы
+    const services = {
+      terapiya: {title:'Терапия', img:'https://images.unsplash.com/photo-1580281657527-47a6c7c8a86f?auto=format&fit=crop&w=1200&q=80',desc:'Ішкі ауруларды диагностикалау және емдеу.'},
+      pediatriya: {title:'Педиатрия', img:'https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1200&q=80',desc:'Балаларға кешенді ем көрсетіледі.'},
+      uzi: {title:'УЗИ және диагностика', img:'https://images.unsplash.com/photo-1629747491323-bb8a9c516650?auto=format&fit=crop&w=1200&q=80',desc:'Ультрадыбыстық және басқа диагностикалық зерттеулер.'},
+      lab: {title:'Лаборатория', img:'https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=1200&q=80',desc:'Қан және басқа биологиялық сынамалар талдауы.'}
+    };
+    const serviceList = document.getElementById('service-list');
+    Object.keys(services).forEach(k=>{
+      const s = services[k];
+      const div = document.createElement('div');
+      div.className = 'card';
+      div.style.marginTop = '10px';
+      div.innerHTML = `<div style="display:flex;gap:12px;align-items:center"><img src="${s.img}" alt="${s.title}" style="width:110px;height:80px;object-fit:cover;border-radius:8px"><div><strong>${s.title}</strong><div class=\"muted\">${s.desc}</div><div style=\"margin-top:8px\"><a href=\"#\" data-service=\"${k}\" class=\"btn\">Толығырақ</a></div></div></div>`;
+      serviceList.appendChild(div);
+    });
+    // обработка кнопок 'Толығырақ'
+    document.addEventListener('click', e=>{
+      const btn = e.target.closest('a[data-service]');
+      if(btn){
+        e.preventDefault();
+        const key = btn.dataset.service;
+        const s = services[key];
+        const detail = document.getElementById('service-detail');
+        detail.innerHTML = `<div class=\"card\"><h2 class=\"gold\">${s.title}</h2><img src=\"${s.img}\" style=\"width:100%;border-radius:12px;margin-top:12px\"><p class=\"muted\" style=\"margin-top:12px\">${s.desc}</p><div style=\"margin-top:12px\"><a class=\"btn\" href=\"#booking\" onclick=\"activateTab('booking')\">Қабылдауға жазылу</a> <a href=\"#services\" onclick=\"activateTab('services')\" style=\"margin-left:8px;color:var(--muted)\">Артқа</a></div></div>`;
+        // показать detail
+        document.querySelectorAll('.tab').forEach(t=>t.style.display='none');
+        detail.style.display='block';
+        document.querySelector('nav a[data-tab="services"]').classList.remove('active');
+      }
+    });
+
+    // форма отправки — пока направлена на Formspree. Подсказки в инструкции.
+    const form = document.getElementById('bookingForm');
+    document.getElementById('resetBtn').addEventListener('click', ()=> form.reset());
+
+    // простая валидация номера
+    form.phone && form.phone.addEventListener('input', ()=>{form.phone.value = form.phone.value.replace(/[^0-9+\-() ]/g,'')});
+  </script>
+</body>
+</html>
